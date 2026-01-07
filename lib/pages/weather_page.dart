@@ -5,7 +5,7 @@ import 'package:lottie/lottie.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class WeatherPage extends StatefulWidget {
-  const WeatherPage({super.key});
+  WeatherPage({super.key});
 
   @override
   State<WeatherPage> createState() => _WeatherPageState();

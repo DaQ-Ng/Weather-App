@@ -34,7 +34,7 @@ class WeatherService {
       // fetch the current location
       Position position = await Geolocator.getCurrentPosition(
         locationSettings: const LocationSettings(
-          accuracy: LocationAccuracy.high
+          accuracy: LocationAccuracy.lowest
         )
       );
 
